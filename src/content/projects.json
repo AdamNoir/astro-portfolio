@@ -5,7 +5,7 @@
         "description": "A minimalist portfolio developed with Astro and pure CSS, powered by the PNPM package manager.",
         "tags": ["AstroJS", "CSS"],
         "liveUrl": "https://ivangutierrez-dev.netlify.app",
-        "sourceCodeUrl": "https://github.com/AdamNoir/website.git"
+        "sourceCodeUrl": "https://github.com/AdamNoir/astro-portfolio"
     },
     {
         "id": "2",
@@ -13,7 +13,7 @@
         "description": "A clean and minimalist literature blog for a university club",
         "tags": ["AstroJS", "CSS"],
         "liveUrl": "https://imaginantesfime.netlify.app",
-        "sourceCodeUrl": "https://github.com/AdamNoir/fime-blog.git"
+        "sourceCodeUrl": "https://github.com/AdamNoir/astro-creative-writing-blog"
     },
     {
         "id": "3",
@@ -21,6 +21,14 @@
         "description": "Y2K-style blog for a cosplayer, featuring an image gallery and upcoming events.",
         "tags": ["AstroJS", "CSS"],
         "liveUrl": "https://blueberry-icecherry-cosplay.netlify.app/",
-        "sourceCodeUrl": "https://github.com/AdamNoir/blueberry-icecherry_y2k-blog"
+        "sourceCodeUrl": "https://github.com/AdamNoir/astro-cosplay-blog"
+    },
+    {
+        "id": "4",
+        "name": "NestJS Products API",
+        "description": "Y2K-style blog for a cosplayer, featuring an image gallery and upcoming events.",
+        "tags": ["NestJS", "Postgres", "TypeORM", "Docker"],
+        "liveUrl": "",
+        "sourceCodeUrl": "https://github.com/AdamNoir/nestjs-products-api"
     }
 ]
