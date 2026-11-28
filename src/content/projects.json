@@ -26,9 +26,17 @@
     {
         "id": "4",
         "name": "NestJS Products API",
-        "description": "Y2K-style blog for a cosplayer, featuring an image gallery and upcoming events.",
+        "description": "REST API for products with JWT for authentication",
         "tags": ["NestJS", "Postgres", "TypeORM", "Docker"],
         "liveUrl": "",
         "sourceCodeUrl": "https://github.com/AdamNoir/nestjs-products-api"
+    },
+    {
+        "id": "4",
+        "name": "NestJS Microservices",
+        "description": "Microservices for products and orders, with authentication",
+        "tags": ["NestJS", "Postgres", "Prisma", "Docker"],
+        "liveUrl": "",
+        "sourceCodeUrl": "https://github.com/ivan-microservices-lab"
     }
 ]
