@@ -35,7 +35,7 @@
         "id": "5",
         "name": "NestJS Microservices",
         "description": "Microservices for products and orders, with authentication",
-        "tags": ["NestJS", "Postgres", "Prisma", "Docker"],
+        "tags": ["NestJS", "Postgres", "Mongo", "Sqlite", "Prisma", "Docker"],
         "liveUrl": "",
         "sourceCodeUrl": "https://github.com/ivan-microservices-lab"
     }
