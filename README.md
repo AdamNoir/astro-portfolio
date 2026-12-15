@@ -5,16 +5,17 @@
 
 ## Description
 
-My personal portfolio: home page, projects and blog, with dark and light modes.
+My personal portfolio: home page, projects and blog. 
+
 
 **Live demo:** https://ivangutierrez-dev.netlify.app
 
 ## Screenshots
 
-| Dark | Light |
+|  |  |
 | :--: | :---: |
-| ![Home, dark](/.github/screenshots/dark01.png) | ![Home, light](././.github/screenshots/white01.png) |
-| ![Projects, dark](/.github/screenshots/dark02.png) | ![Projects, light](/.github/screenshots/white02.png) |
+| ![Home, dark](/.github/screenshots/Screenshot1.png) | ![Home, light](././.github/screenshots/Screenshot2.png) |
+| ![Projects, dark](/.github/screenshots/Screenshot3.png) | ![Projects, light](/.github/screenshots/Screenshot4.png) |
 
 ## Tech stack
 
